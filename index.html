@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>spaceTanks · FLOODLINE — a hidden-orders duel in a flooded city</title>
+<meta name="description" content="spaceTanks / FLOODLINE: a two-player hidden-orders tactical duel. Three living tanks per fleet, a city in three layers, orders locked in secret — and a city that breaks back.">
+<meta name="theme-color" content="#04070a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2304070a'/%3E%3Cpath d='M16 5l9 11-9 11L7 16z' fill='none' stroke='%23ffb454' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="frame-head">
+  <a class="brand" href="https://cr8fconclave.com/"><span class="brand__soft">the</span><span class="brand__core">CR8F</span><span class="brand__soft">conclave</span></a>
+  <div class="frame-head__register"><span>_creativeStudio</span><i></i><span>spaceTanks</span></div>
+  <div class="frame-head__state"><i></i><span>Floodline</span></div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="eyebrow">A hidden-orders tactical duel · two players · two private screens</p>
+    <h1 class="game-title">space<em>Tanks</em></h1>
+    <p class="game-sub">FLOODLINE</p>
+    <p class="premise">Three living tanks apiece, hidden from each other in a city built on water. Every order is given in secret and locked before it is revealed — and every shot is answered by the city itself. Bridges fall. Tunnels flood.</p>
+    <ul class="meta-strip">
+      <li><b>2</b> players</li>
+      <li><b>3</b> tanks per fleet</li>
+      <li><b>3</b> depths to hide in</li>
+      <li><b>2</b> hits to kill</li>
+    </ul>
+    <figure class="plate plate--hero">
+      <img src="assets/hero-breach.jpg" alt="A shot drops the F6 bridge into the Basin while the Underworks floods below; Vega holds the shore, listening">
+      <figcaption><span>F6 · Breach</span> The bridge falls, the tunnel floods — one shot, three layers changed.</figcaption>
+    </figure>
+  </section>
+
+  <!-- THE FLEETS -->
+  <section class="chapter" id="fleets">
+    <div class="chapter-head">
+      <p class="eyebrow">01 · The fleets</p>
+      <h2>Six hulls. One gift each.</h2>
+      <p class="lede">You command three. The other three are somewhere in the water, listening back. The player who creates the room commands Fleet 01.</p>
+    </div>
+
+    <h3 class="fleet-name">Fleet 01</h3>
+    <div class="fleet-grid">
+      <article class="hull">
+        <figure class="plate plate--card"><img src="assets/veh-vega.jpg" alt="Vega, a violet listening hull with a still water deck" loading="lazy"></figure>
+        <div class="hull-body">
+          <h4>Vega</h4>
+          <p class="ability">Listen</p>
+          <p>Probe a whole row for real hulls. A tank that moved this turn or the one before leaves a wake at its exact depth — and decoys don’t fool Vega.</p>
+        </div>
+      </article>
+      <article class="hull">
+        <figure class="plate plate--card"><img src="assets/veh-antares.jpg" alt="Antares, a heavy red assault hull" loading="lazy"></figure>
+        <div class="hull-body">
+          <h4>Antares</h4>
+          <p class="ability">Aftermath</p>
+          <p>After your fleet misses, strike all three depths in the same column — or one square north, south, east or west. Every miss opens one gate.</p>
+        </div>
+      </article>
+      <article class="hull">
+        <figure class="plate plate--card"><img src="assets/veh-scorpius.jpg" alt="Scorpius, a dark hull built to merge with a wall" loading="lazy"></figure>
+        <div class="hull-body">
+          <h4>Scorpius</h4>
+          <p class="ability">Blindwall</p>
+          <p>Merge into a nearby Basin wall and vanish from scans. A precise shot can still find you — and moving or firing tears the panel open.</p>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="fleet-name">Fleet 02</h3>
+    <div class="fleet-grid">
+      <article class="hull">
+        <figure class="plate plate--card"><img src="assets/veh-cassiopeia.jpg" alt="Cassiopeia, a white and red hull that projects false contacts" loading="lazy"></figure>
+        <div class="hull-body">
+          <h4>Cassiopeia</h4>
+          <p class="ability">Threefold</p>
+          <p>Project two false contacts onto a nearby square for three rounds. Scans pick them up as real hulls. Only Vega can tell the difference.</p>
+        </div>
+      </article>
+      <article class="hull">
+        <figure class="plate plate--card"><img src="assets/veh-rigel.jpg" alt="Rigel, a rust-red diving hull made for the tunnels" loading="lazy"></figure>
+        <div class="hull-body">
+          <h4>Rigel</h4>
+          <p class="ability">Undercity</p>
+          <p>Dive into a nearby tunnel and leave a false roof floating on the surface. Surface again — or leave by lift — before you fire.</p>
+        </div>
+      </article>
+      <article class="hull">
+        <figure class="plate plate--card"><img src="assets/veh-andromeda.jpg" alt="Andromeda, a broad hull that raises the Orchard shield" loading="lazy"></figure>
+        <div class="hull-body">
+          <h4>Andromeda</h4>
+          <p class="ability">Orchard</p>
+          <p>Raise a shield across three squares on any level. It deflects one shot a row north — south at the edge — and holds up to three rounds. Both players see the anchors.</p>
+        </div>
+      </article>
+    </div>
+
+    <figure class="plate">
+      <img src="assets/plate-orchard.jpg" alt="Andromeda raises the Orchard shield over F6 in the Basin, beneath the Highway bridges" loading="lazy">
+      <figcaption><span>F6 · Orchard</span> Andromeda’s shield, raised over the Basin. The anchors show to both players — the protection is no secret.</figcaption>
+    </figure>
+  </section>
+
+  <!-- THE CITY -->
+  <section class="chapter" id="city">
+    <div class="chapter-head">
+      <p class="eyebrow">02 · The city</p>
+      <h2>One board. Three depths.</h2>
+      <p class="lede">Every square exists on the Highway, in the Basin and down in the Underworks — stacked in a single column. A contact tells you a square. It never tells you the floor.</p>
+    </div>
+
+    <div class="layer-grid">
+      <article class="layer">
+        <p class="layer-index">Layer I</p>
+        <h3>The Highway</h3>
+        <p>The bridges and elevated roads above the water. Open ground with long sightlines and nowhere to hide — and a bridge that takes a shot comes down, with the road it carried.</p>
+      </article>
+      <article class="layer">
+        <p class="layer-index">Layer II</p>
+        <h3>The Basin</h3>
+        <p>The water surface, where most of the fight lives. Walls to merge into, wakes that betray a moving hull — and the layer every order assumes unless it names another.</p>
+      </article>
+      <article class="layer">
+        <p class="layer-index">Layer III</p>
+        <h3>The Underworks</h3>
+        <p>The tunnels underneath. Hulls dive here to disappear, travel hidden and surface somewhere else — until a shot upstairs floods the dark and flushes them out.</p>
+      </article>
+    </div>
+
+    <div class="plate-pair">
+      <figure class="plate">
+        <img src="assets/plate-contact.jpg" alt="A contact column drawn through all three layers at F6 — Highway, Basin and Underworks in one square" loading="lazy">
+        <figcaption><span>F6 · Contact</span> One square, three floors. Depth unknown.</figcaption>
+      </figure>
+      <figure class="plate">
+        <img src="assets/plate-underworks.jpg" alt="Rigel concealed in the Underworks, below the waterline of the Basin" loading="lazy">
+        <figcaption><span>F6 · Underworks</span> Rigel, concealed — the city from underneath.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- HOW A TURN WORKS -->
+  <section class="chapter" id="turns">
+    <div class="chapter-head">
+      <p class="eyebrow">03 · How a turn works</p>
+      <h2>Orders in secret. Resolution in the open.</h2>
+      <p class="lede">Each turn, each player gives one order to one tank. Nothing is revealed until both sides have locked.</p>
+    </div>
+
+    <ol class="steps">
+      <li>
+        <p class="step-name">Choose</p>
+        <p>Pick one of your three tanks and one order — <b>Move</b>, <b>Scan</b>, <b>Fire</b>, or the tank’s own gift.</p>
+      </li>
+      <li>
+        <p class="step-name">Aim through the layers</p>
+        <p>Name a layer and a target square. Switch depths to look above and below your target before you commit to it.</p>
+      </li>
+      <li>
+        <p class="step-name">Lock in secret</p>
+        <p>Both players lock privately, on their own screens. Your opponent’s order stays hidden until yours is in.</p>
+      </li>
+      <li>
+        <p class="step-name">Resolve</p>
+        <p>Movement resolves first, then defenses, scans and fire. Then the city answers — bridges fall, tunnels flood, wakes spread across the water.</p>
+      </li>
+    </ol>
+
+    <p class="win-line">Two hits destroy a hull. <span>Lose all three tanks, and the water keeps them.</span></p>
+
+    <figure class="plate">
+      <img src="assets/board.jpg" alt="The tactical board: a ten-by-ten grid across three layers, fleets deployed in secret" loading="lazy">
+      <figcaption><span>The board</span> The duel plays on a tactical map of the same city — the field guide paints the moves the map makes.</figcaption>
+    </figure>
+
+    <div class="note-panel">
+      <h3>Reading a scan</h3>
+      <p>A scan reads a 3 × 3 area across every layer — but a gold diamond can be a decoy, and never guarantees a depth. Reports are dated: a wake marks where a hull <em>was</em>. Red circles and crosses keep your past hits and misses on the record.</p>
+    </div>
+
+    <div class="plate-pair">
+      <figure class="plate">
+        <img src="assets/plate-deflection.jpg" alt="The Orchard shield deflects a shot away from F6; the deflected round lands at F5" loading="lazy">
+        <figcaption><span>F6 · Deflected</span> Defenses resolve before fire — the shot bends, F6 safe, F5 a miss.</figcaption>
+      </figure>
+      <figure class="plate">
+        <img src="assets/plate-aftermath.jpg" alt="Antares opens the Aftermath gate down the F6 column, through all three depths" loading="lazy">
+        <figcaption><span>F6 · Aftermath</span> A miss is not wasted. Antares strikes the whole column.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FIELD-GUIDE REPLAY -->
+  <section class="chapter" id="replay">
+    <div class="chapter-head">
+      <p class="eyebrow">04 · Field-guide replay</p>
+      <h2>Eleven turns, scripted.</h2>
+      <p class="lede">A guided match, exactly as the field guide deals it. Deploy by hand — Fleet 01 deep, Fleet 02 shallow — then enter each pair of orders and lock before moving on. All squares are in the Basin unless an order names a different depth.</p>
+    </div>
+
+    <div class="deploy-grid">
+      <div class="deploy">
+        <h3>Fleet 01 deploys</h3>
+        <ul>
+          <li><span>Vega</span><b>D8</b></li>
+          <li><span>Antares</span><b>H8 · Highway</b></li>
+          <li><span>Scorpius</span><b>C8</b></li>
+        </ul>
+      </div>
+      <div class="deploy">
+        <h3>Fleet 02 deploys</h3>
+        <ul>
+          <li><span>Cassiopeia</span><b>D2</b></li>
+          <li><span>Rigel</span><b>F3</b></li>
+          <li><span>Andromeda</span><b>H3</b></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="replay-table" role="table" aria-label="Field-guide replay, turns 1 to 11">
+      <div class="replay-row replay-head" role="row">
+        <span>Turn</span><span>Fleet 01</span><span>Fleet 02</span>
+      </div>
+      <div class="replay-row" role="row"><span class="turn">01</span><span><b>Scorpius</b> Move → C6</span><span><b>Rigel</b> Move → F5</span></div>
+      <div class="replay-row" role="row"><span class="turn">02</span><span><b>Vega</b> Scan → G3</span><span><b>Rigel</b> Undercity → F6, Underworks</span></div>
+      <div class="replay-row" role="row"><span class="turn">03</span><span><b>Antares</b> Move → H6, Highway</span><span><b>Andromeda</b> Move → H5</span></div>
+      <div class="replay-row" role="row"><span class="turn">04</span><span><b>Vega</b> Move → D6</span><span><b>Andromeda</b> Move → G6</span></div>
+      <div class="replay-row" role="row"><span class="turn">05</span><span><b>Vega</b> Listen → A2</span><span><b>Cassiopeia</b> Move → E3</span></div>
+      <div class="replay-row" role="row"><span class="turn">06</span><span><b>Vega</b> Scan → F6</span><span><b>Andromeda</b> Scan → H7</span></div>
+      <p class="replay-note">Fleet 1 sees a contact at F6. Which layer is it on?</p>
+      <div class="replay-row" role="row"><span class="turn">07</span><span><b>Vega</b> Fire → F6, Highway</span><span><b>Cassiopeia</b> Threefold → C3</span></div>
+      <p class="replay-note">Watch F6 on each level. The bridge falls and the tunnel floods. Rigel surfaces. The miss gives Antares a gate.</p>
+      <div class="replay-row" role="row"><span class="turn">08</span><span><b>Antares</b> Aftermath → F6</span><span><b>Andromeda</b> Orchard → F6</span></div>
+      <p class="replay-note">The Basin shot glances off the shield into F5. Rigel survives.</p>
+      <div class="replay-row" role="row"><span class="turn">09</span><span><b>Scorpius</b> Blindwall → C5</span><span><b>Cassiopeia</b> Move → E4</span></div>
+      <div class="replay-row" role="row"><span class="turn">10</span><span><b>Scorpius</b> Scan → E4</span><span><b>Cassiopeia</b> Threefold → C4</span></div>
+      <p class="replay-note">Compare Fleet 1’s contacts with the water disturbance on turn 9.</p>
+      <div class="replay-row" role="row"><span class="turn">11</span><span><b>Scorpius</b> Fire → E4</span><span><b>Rigel</b> Scan → C5</span></div>
+      <p class="replay-note">The scan misses Scorpius inside the wall. Firing opens the wall and costs Cassiopeia one plate. Both players now have a target.</p>
+    </div>
+
+    <div class="plate-pair">
+      <figure class="plate">
+        <img src="assets/plate-cassiopeia.jpg" alt="Threefold: one real hull at E4 and two echoes at C4 and G4" loading="lazy">
+        <figcaption><span>Threefold</span> One hull is real. Two are echoes. Scans can’t tell — Vega can.</figcaption>
+      </figure>
+      <figure class="plate">
+        <img src="assets/plate-scorpius.jpg" alt="Scorpius merged into the Blindwall at C5 on turn 9, its wake showing at E4" loading="lazy">
+        <figcaption><span>Turn 09 · Blindwall</span> Scorpius, merged at C5. The water at E4 remembers something.</figcaption>
+      </figure>
+    </div>
+
+    <figure class="plate">
+      <img src="assets/plate-ambush.jpg" alt="Turn 11: Scorpius fires out of the wall and hits Cassiopeia at E4" loading="lazy">
+      <figcaption><span>Turn 11 · E4, hit</span> The wall opens. Cassiopeia takes the plate.</figcaption>
+    </figure>
+
+    <p class="replay-close">From turn 12 onward, play the match out in private.<span>For a different ending, try moving Rigel on turn 7.</span></p>
+  </section>
+
+  <!-- PLAY IT -->
+  <section class="chapter" id="play">
+    <div class="chapter-head">
+      <p class="eyebrow">05 · Play it</p>
+      <h2>The playtest, on your own network.</h2>
+      <p class="lede">spaceTanks is a local-network game: one computer hosts, the second player joins from a browser on the same network, and each fleet stays on its own private screen. The whole game is in the download — no accounts, nothing to install beyond Python.</p>
+    </div>
+
+    <div class="play-panel">
+      <a class="download" href="spacetanks-playtest.zip" download>Download the playtest <span>spacetanks-playtest.zip · 16 MB</span></a>
+      <ol class="setup">
+        <li>Unzip the folder on a computer with <b>Python 3.10 or newer</b>. No other packages are needed — the second player just needs a browser.</li>
+        <li>On macOS, open <b>Start.command</b>. On any system, open a terminal in the folder and run <code>python3 -B server.py --open</code> (Windows: <code>py -3 -B server.py --open</code>). Keep the terminal open.</li>
+        <li>Choose <b>Create room</b>. Give the second player the six-character code and the network address printed in the terminal — they open it and choose <b>Join room</b>. Testing solo? Join from a private browser window on the host.</li>
+        <li>Keep both tabs open — refresh a tab to reconnect. <b>Ctrl+C</b> in the terminal ends the game and erases all rooms.</li>
+      </ol>
+      <p class="lan-note">The host serves the game over plain HTTP on your trusted local network, the way the game is built to be played — keep it on the home network, off the public internet.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p class="foot-brand"><span class="brand__soft">the</span><span class="brand__core">CR8F</span><span class="brand__soft">conclave</span></p>
+  <p>spaceTanks / FLOODLINE — a _creativeStudio work.</p>
+  <p><a href="https://cr8fconclave.com/">cr8fconclave.com</a></p>
+</footer>
+
+</body>
+</html>
